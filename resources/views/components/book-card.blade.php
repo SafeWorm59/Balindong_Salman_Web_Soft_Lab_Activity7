@@ -15,7 +15,7 @@
         <!-- Overlay Gradient for Info -->
         <div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex flex-col justify-end p-6">
             <h3 class="font-bold text-white text-lg mb-1 truncate leading-tight">{{ $book->title }}</h3>
-            <p class="text-skyblue-100 text-sm mb-3 line-clamp-2">{{ $book->author }}</p>
+            <p class="text-indigo-100 text-sm mb-3 line-clamp-2">{{ $book->author }}</p>
         </div>
     </div>
 
@@ -28,7 +28,7 @@
             @auth
                 <form action="{{ route('cart.add', $book) }}" method="POST" class="flex-1">
                     @csrf
-                    <button type="submit" class="w-full glass-button bg-skyblue-500/90 hover:bg-skyblue-600/90 text-white py-2.5 text-xs leading-tight shadow-md">
+                    <button type="submit" class="w-full glass-button bg-indigo-500/90 hover:bg-indigo-600/90 text-white py-2.5 text-xs leading-tight shadow-md">
                         Add Cart
                     </button>
                 </form>

@@ -17,18 +17,18 @@
     @stack('styles')
 </head>
     <body class="font-sans antialiased bg-animated-gradient text-slate-800 relative overflow-x-hidden min-h-screen">
-        <!-- Animated Sky Blue Background Elements -->
+        <!-- Animated Background Elements -->
         <div class="fixed inset-0 overflow-hidden pointer-events-none z-0">
-            <!-- Floating sky blue orbs -->
-            <div class="absolute top-20 -left-32 w-72 h-72 bg-skyblue-400/20 rounded-full mix-blend-screen blur-3xl opacity-40 animate-float-slow" style="animation-delay: 0s"></div>
-            <div class="absolute top-1/2 -right-32 w-80 h-80 bg-skyblue-300/30 rounded-full mix-blend-screen blur-3xl opacity-40 animate-float-slow" style="animation-delay: 2s"></div>
-            <div class="absolute bottom-20 left-1/4 w-64 h-64 bg-skyblue-500/25 rounded-full mix-blend-screen blur-3xl opacity-40 animate-float-slow" style="animation-delay: 4s"></div>
+            <!-- Floating orbs -->
+            <div class="absolute top-20 -left-32 w-72 h-72 bg-indigo-400/20 rounded-full mix-blend-screen blur-3xl opacity-40 animate-float-slow" style="animation-delay: 0s"></div>
+            <div class="absolute top-1/2 -right-32 w-80 h-80 bg-indigo-300/30 rounded-full mix-blend-screen blur-3xl opacity-40 animate-float-slow" style="animation-delay: 2s"></div>
+            <div class="absolute bottom-20 left-1/4 w-64 h-64 bg-purple-500/25 rounded-full mix-blend-screen blur-3xl opacity-40 animate-float-slow" style="animation-delay: 4s"></div>
             
             <!-- Light aurora -->
-            <div class="absolute top-0 left-0 right-0 h-80 bg-gradient-to-b from-skyblue-200/40 via-transparent to-skyblue-100/30 mix-blend-overlay blur-xl opacity-60 animate-aurora"></div>
+            <div class="absolute top-0 left-0 right-0 h-80 bg-gradient-to-b from-indigo-200/40 via-transparent to-purple-100/30 mix-blend-overlay blur-xl opacity-60 animate-aurora"></div>
             
             <!-- Shimmer overlay -->
-            <div class="absolute inset-0 bg-gradient-to-r from-skyblue-200/10 via-white/5 to-skyblue-200/10 animate-shimmer"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-indigo-200/10 via-white/5 to-purple-200/10 animate-shimmer"></div>
         </div>
 
         <!-- Fixed Glass Nav -->

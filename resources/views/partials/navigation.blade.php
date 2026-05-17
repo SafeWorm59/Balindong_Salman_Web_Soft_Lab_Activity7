@@ -4,7 +4,7 @@
         <div class="flex justify-between items-center h-16">
             <!-- Logo -->
             <div class="flex items-center">
-                <a href="{{ route('home') }}" class="text-2xl font-bold bg-gradient-to-r from-skyblue-500 to-skyblue-600 bg-clip-text text-transparent drop-shadow-lg">
+                <a href="{{ route('home') }}" class="text-2xl font-bold bg-gradient-to-r from-indigo-500 to-indigo-600 bg-clip-text text-transparent drop-shadow-lg">
                     PageTurner
                 </a>
             </div>
@@ -45,7 +45,7 @@
                     <a href="{{ route('login') }}" class="glass-button text-sm px-4 py-2">
                         Login
                     </a>
-                    <a href="{{ route('register') }}" class="glass-button bg-gradient-to-r from-skyblue-500 to-blue-500 text-white text-sm px-6 py-2 shadow-2xl hover:shadow-amber-500/50">
+                    <a href="{{ route('register') }}" class="glass-button bg-gradient-to-r from-indigo-500 to-purple-500 text-white text-sm px-6 py-2 shadow-2xl hover:shadow-purple-500/50">
                         Register
                     </a>
                 @endauth
